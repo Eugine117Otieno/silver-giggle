@@ -2,45 +2,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Movies | SILVER-GIGGLE</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies | SILVER-GIGGLE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+
 <header class="navbar">
-<a class="logo" href="index.html">SILVER<span>-GIGGLE</span></a>
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
-<nav id="navLinks">
-<a href="index.html">Home</a><a class="active" href="movies.html">Movies</a>
-<a href="music.html">Music</a><a href="gaming.html">Gaming</a>
-<a href="news.html">News</a><a href="about.html">About</a>
-<a href="contact.html">Contact</a>
-</nav>
+  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a class="active" href="movies.html">Movies</a>
+    <a href="music.html">Music</a>
+    <a href="gaming.html">Gaming</a>
+    <a href="news.html">News</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </header>
 
 <main class="page">
-<div class="page-heading">
-<span class="eyebrow">CINEMA WORLD</span>
-<h1>Explore <span>Movies</span></h1>
-<p>Discover different movie genres and stories.</p>
-</div>
+  <div class="page-heading">
+    <span class="eyebrow">CINEMA WORLD</span>
+    <h1>Explore <span>Movies</span></h1>
+    <p>Discover exciting movie categories and stories.</p>
+  </div>
 
-<div class="filter-bar">
-<input type="search" id="movieSearch" placeholder="Search movies..." oninput="filterCards('movieSearch','movieGrid')">
-</div>
+  <div class="filter-bar">
+    <input type="search" id="movieSearch" placeholder="Search movies..." aria-label="Search movies">
+  </div>
 
-<div class="content-grid" id="movieGrid">
-<article class="media-card"><div class="poster poster1">🚀</div><div class="card-body"><span class="tag">SCI-FI</span><h3>Beyond The Stars</h3><p>A journey into the unknown.</p></div></article>
-<article class="media-card"><div class="poster poster2">🦸</div><div class="card-body"><span class="tag">ACTION</span><h3>Power Within</h3><p>A story of courage and strength.</p></div></article>
-<article class="media-card"><div class="poster poster3">😂</div><div class="card-body"><span class="tag">COMEDY</span><h3>Crazy Weekend</h3><p>A weekend full of surprises.</p></div></article>
-<article class="media-card"><div class="poster poster4">❤️</div><div class="card-body"><span class="tag">ROMANCE</span><h3>Forever Together</h3><p>A story about friendship and love.</p></div></article>
-<article class="media-card"><div class="poster poster5">👻</div><div class="card-body"><span class="tag">HORROR</span><h3>Dark Shadows</h3><p>Mysteries in an abandoned house.</p></div></article>
-<article class="media-card"><div class="poster poster6">🏆</div><div class="card-body"><span class="tag">DRAMA</span><h3>The Big Dream</h3><p>Never give up on your dreams.</p></div></article>
-</div>
+  <div class="content-grid" id="movieGrid">
+    <article class="media-card">
+      <div class="poster poster1">🚀</div>
+      <div class="card-body">
+        <span class="tag">SCI-FI</span>
+        <h3>Beyond The Stars</h3>
+        <p>A journey into the unknown universe.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="poster poster2">🦸</div>
+      <div class="card-body">
+        <span class="tag">ACTION</span>
+        <h3>Power Within</h3>
+        <p>A story of courage and strength.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="poster poster3">😂</div>
+      <div class="card-body">
+        <span class="tag">COMEDY</span>
+        <h3>Crazy Weekend</h3>
+        <p>A weekend full of surprises.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="poster poster4">❤️</div>
+      <div class="card-body">
+        <span class="tag">ROMANCE</span>
+        <h3>Forever Together</h3>
+        <p>A story about friendship and love.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="poster poster5">👻</div>
+      <div class="card-body">
+        <span class="tag">HORROR</span>
+        <h3>Dark Shadows</h3>
+        <p>Mysteries in an abandoned house.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="poster poster6">🏆</div>
+      <div class="card-body">
+        <span class="tag">DRAMA</span>
+        <h3>The Big Dream</h3>
+        <p>Never give up on your dreams.</p>
+      </div>
+    </article>
+  </div>
+
+  <p id="noMovies" class="notice" hidden>No matching movies found.</p>
+  <p class="notice">These are fictional sample movie listings.</p>
 </main>
 
-<footer><p>© 2026 SILVER-GIGGLE. All rights reserved.</p></footer>
+<footer>
+  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
