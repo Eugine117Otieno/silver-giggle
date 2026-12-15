@@ -4,14 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SILVER-GIGGLE is your destination for movies, music, gaming and entertainment.">
   <title>SILVER-GIGGLE | Home</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
+
 <header class="navbar">
-  <a class="logo" href="index.html">SILVER<span>-GIGGLE</span></a>
-  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
   <nav id="navLinks">
     <a class="active" href="index.html">Home</a>
     <a href="movies.html">Movies</a>
@@ -24,56 +26,71 @@
 </header>
 
 <main>
-<section class="hero">
-  <div class="hero-content">
-    <span class="eyebrow">YOUR WORLD OF ENTERTAINMENT</span>
-    <h1>Entertainment<br>Without <span>Limits.</span></h1>
-    <p>Discover movies, music, gaming and the latest entertainment stories all in one place.</p>
-    <a href="movies.html" class="btn">Explore Now →</a>
-  </div>
-</section>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">WELCOME TO SILVER-GIGGLE</span>
+      <h1>Entertainment<br>Without <span>Limits.</span></h1>
+      <p>Discover movies, music, gaming and exciting entertainment stories all in one place.</p>
+      <a href="movies.html" class="btn">Explore Entertainment →</a>
+    </div>
+  </section>
 
-<section class="section">
-  <div class="section-heading">
-    <div><span class="eyebrow">EXPLORE</span><h2>Discover Our World</h2></div>
-  </div>
-  <div class="category-grid">
-    <a href="movies.html" class="category-card movie">
-      <span>🎬</span><h3>Movies</h3><p>Discover amazing films.</p>
-    </a>
-    <a href="music.html" class="category-card music">
-      <span>🎵</span><h3>Music</h3><p>Find your rhythm.</p>
-    </a>
-    <a href="gaming.html" class="category-card gaming">
-      <span>🎮</span><h3>Gaming</h3><p>Enter the gaming world.</p>
-    </a>
-    <a href="news.html" class="category-card news">
-      <span>📰</span><h3>Entertainment News</h3><p>Stay informed.</p>
-    </a>
-  </div>
-</section>
+  <section class="section">
+    <div class="section-heading">
+      <span class="eyebrow">EXPLORE OUR PLATFORM</span>
+      <h2>Discover Our World</h2>
+      <p>Everything you love, in one entertainment destination.</p>
+    </div>
 
-<section class="section featured">
-  <span class="eyebrow">THE EXPERIENCE</span>
-  <h2>Entertainment Starts Here</h2>
-  <p>From blockbuster discoveries to incredible music and gaming experiences, SILVER-GIGGLE brings your entertainment interests together.</p>
-  <a href="about.html" class="btn">Learn About Us</a>
-</section>
+    <div class="category-grid">
+      <a href="movies.html" class="category-card">
+        <span>🎬</span>
+        <h3>Movies</h3>
+        <p>Explore movie genres and stories.</p>
+      </a>
 
-<section class="newsletter">
-  <h2>Stay in the Spotlight</h2>
-  <p>Subscribe for entertainment updates.</p>
-  <form id="newsletterForm">
-    <input type="email" placeholder="Enter your email" required>
-    <button class="btn" type="submit">Subscribe</button>
-  </form>
-  <p id="newsletterMessage" class="message"></p>
-</section>
+      <a href="music.html" class="category-card">
+        <span>🎵</span>
+        <h3>Music</h3>
+        <p>Discover sounds from around the world.</p>
+      </a>
+
+      <a href="gaming.html" class="category-card">
+        <span>🎮</span>
+        <h3>Gaming</h3>
+        <p>Enter the exciting gaming universe.</p>
+      </a>
+
+      <a href="news.html" class="category-card">
+        <span>📰</span>
+        <h3>Entertainment News</h3>
+        <p>Read entertainment updates and stories.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="featured">
+    <span class="eyebrow">THE SILVER-GIGGLE EXPERIENCE</span>
+    <h2>Your Entertainment Starts Here</h2>
+    <p>From movies and music to gaming and digital discoveries, enjoy a platform designed for entertainment lovers.</p>
+    <a href="about.html" class="btn">Discover Our Story</a>
+  </section>
+
+  <section class="newsletter">
+    <h2>Stay in the Spotlight</h2>
+    <p>Join our newsletter for entertainment updates.</p>
+    <form id="newsletterForm">
+      <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+    <p id="newsletterMessage" class="message" aria-live="polite"></p>
+  </section>
 </main>
 
 <footer>
-  <p>© 2026 SILVER-GIGGLE. All rights reserved.</p>
-  <p>Your world. Your entertainment.</p>
+  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+  <p>Your World. Your Entertainment.</p>
 </footer>
+
 </body>
 </html>
