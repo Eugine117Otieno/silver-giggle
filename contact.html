@@ -2,50 +2,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | SILVER-GIGGLE</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SILVER-GIGGLE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+
 <header class="navbar">
-<a class="logo" href="index.html">SILVER<span>-GIGGLE</span></a>
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
-<nav id="navLinks">
-<a href="index.html">Home</a><a href="movies.html">Movies</a>
-<a href="music.html">Music</a><a href="gaming.html">Gaming</a>
-<a href="news.html">News</a><a href="about.html">About</a>
-<a class="active" href="contact.html">Contact</a>
-</nav>
+  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="movies.html">Movies</a>
+    <a href="music.html">Music</a>
+    <a href="gaming.html">Gaming</a>
+    <a href="news.html">News</a>
+    <a href="about.html">About</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
 </header>
 
 <main class="page">
-<div class="page-heading">
-<span class="eyebrow">GET IN TOUCH</span>
-<h1>Contact <span>Us</span></h1>
-<p>Have an idea, question or suggestion? Send us a message.</p>
-</div>
+  <div class="page-heading">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h1>Contact <span>Us</span></h1>
+    <p>Have an idea, question or suggestion? We would love to hear from you.</p>
+  </div>
 
-<section class="contact-box">
-<form id="contactForm">
-<label for="name">Your Name</label>
-<input id="name" type="text" placeholder="Enter your name" required>
+  <section class="contact-box">
+    <form id="contactForm">
+      <label for="name">Your Name</label>
+      <input id="name" type="text" placeholder="Enter your name" required>
 
-<label for="email">Email Address</label>
-<input id="email" type="email" placeholder="Enter your email" required>
+      <label for="email">Email Address</label>
+      <input id="email" type="email" placeholder="Enter your email" required>
 
-<label for="subject">Subject</label>
-<input id="subject" type="text" placeholder="Message subject" required>
+      <label for="subject">Subject</label>
+      <input id="subject" type="text" placeholder="Enter subject" required>
 
-<label for="message">Your Message</label>
-<textarea id="message" rows="6" placeholder="Write your message..." required></textarea>
+      <label for="message">Your Message</label>
+      <textarea id="message" rows="6" placeholder="Write your message..." required></textarea>
 
-<button type="submit" class="btn">Send Message →</button>
-<p id="contactMessage" class="message"></p>
-</form>
-</section>
+      <button type="submit" class="btn">Send Message →</button>
+      <p id="contactMessage" class="message" aria-live="polite"></p>
+    </form>
+  </section>
 </main>
-<footer><p>© 2026 SILVER-GIGGLE. All rights reserved.</p></footer>
+
+<footer>
+  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
