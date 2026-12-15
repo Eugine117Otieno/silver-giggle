@@ -2,38 +2,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>News | SILVER-GIGGLE</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News | SILVER-GIGGLE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+
 <header class="navbar">
-<a class="logo" href="index.html">SILVER<span>-GIGGLE</span></a>
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
-<nav id="navLinks">
-<a href="index.html">Home</a><a href="movies.html">Movies</a>
-<a href="music.html">Music</a><a href="gaming.html">Gaming</a>
-<a class="active" href="news.html">News</a><a href="about.html">About</a>
-<a href="contact.html">Contact</a>
-</nav>
+  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="movies.html">Movies</a>
+    <a href="music.html">Music</a>
+    <a href="gaming.html">Gaming</a>
+    <a class="active" href="news.html">News</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </header>
 
 <main class="page">
-<div class="page-heading">
-<span class="eyebrow">THE LATEST</span>
-<h1>Entertainment <span>News</span></h1>
-<p>Stories, trends and updates from the entertainment world.</p>
-</div>
+  <div class="page-heading">
+    <span class="eyebrow">WHAT'S HAPPENING</span>
+    <h1>Entertainment <span>News</span></h1>
+    <p>Read stories about entertainment, creativity and technology.</p>
+  </div>
 
-<div class="content-grid">
-<article class="media-card"><div class="news-art">🎬</div><div class="card-body"><span class="tag">MOVIES</span><h3>The Future of Cinema</h3><p>Discover how technology is changing filmmaking.</p></div></article>
-<article class="media-card"><div class="news-art">🎤</div><div class="card-body"><span class="tag">MUSIC</span><h3>Music Around the World</h3><p>Explore the influence of global music.</p></div></article>
-<article class="media-card"><div class="news-art">🎮</div><div class="card-body"><span class="tag">GAMING</span><h3>Gaming and Innovation</h3><p>Discover new ideas in gaming.</p></div></article>
-</div>
-<p class="notice">These are example editorial stories, not live news reports.</p>
+  <div class="content-grid">
+    <article class="media-card">
+      <div class="news-art">🎬</div>
+      <div class="card-body">
+        <span class="tag">MOVIES</span>
+        <h3>The Future of Cinema</h3>
+        <p>Discover how technology is changing filmmaking.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="news-art">🎤</div>
+      <div class="card-body">
+        <span class="tag">MUSIC</span>
+        <h3>Music Around the World</h3>
+        <p>Explore the influence of global music.</p>
+      </div>
+    </article>
+
+    <article class="media-card">
+      <div class="news-art">🎮</div>
+      <div class="card-body">
+        <span class="tag">GAMING</span>
+        <h3>Gaming and Innovation</h3>
+        <p>Discover new ideas in gaming.</p>
+      </div>
+    </article>
+  </div>
+
+  <p class="notice">The articles shown are sample stories, not live news reports.</p>
 </main>
-<footer><p>© 2026 SILVER-GIGGLE. All rights reserved.</p></footer>
+
+<footer>
+  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
