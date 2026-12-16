@@ -2,76 +2,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gaming | SILVER-GIGGLE</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILVER-GIGGLE | Gaming</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-<header class="navbar">
-  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
-  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navLinks">
-    <a href="index.html">Home</a>
-    <a href="movies.html">Movies</a>
-    <a href="music.html">Music</a>
-    <a class="active" href="gaming.html">Gaming</a>
-    <a href="news.html">News</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">SILVER-GIGGLE</h2>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main class="page">
-  <div class="page-heading">
-    <span class="eyebrow">LEVEL UP</span>
-    <h1>Gaming <span>Zone</span></h1>
-    <p>Explore the exciting world of video games.</p>
-  </div>
+<main class="container page-content">
+    <h1 class="page-title">Gaming Zone 🎮</h1>
+    <p class="page-intro">Explore different gaming categories.</p>
 
-  <div class="content-grid">
-    <article class="media-card">
-      <div class="game-art">⚽</div>
-      <div class="card-body">
-        <span class="tag">SPORTS</span>
-        <h3>Sports Games</h3>
-        <p>Football, basketball and more.</p>
-      </div>
-    </article>
+    <div class="card-grid">
+        <div class="card">
+            <div class="card-icon">⚽</div>
+            <h3>Sports Games</h3>
+            <p>Football, basketball and racing games.</p>
+        </div>
 
-    <article class="media-card">
-      <div class="game-art">🏎️</div>
-      <div class="card-body">
-        <span class="tag">RACING</span>
-        <h3>Racing Games</h3>
-        <p>Speed and competition.</p>
-      </div>
-    </article>
+        <div class="card">
+            <div class="card-icon">🧩</div>
+            <h3>Puzzle Games</h3>
+            <p>Challenge your brain with puzzles.</p>
+        </div>
 
-    <article class="media-card">
-      <div class="game-art">🧩</div>
-      <div class="card-body">
-        <span class="tag">PUZZLE</span>
-        <h3>Puzzle Games</h3>
-        <p>Challenge your mind.</p>
-      </div>
-    </article>
+        <div class="card">
+            <div class="card-icon">🏎️</div>
+            <h3>Racing Games</h3>
+            <p>Experience exciting racing challenges.</p>
+        </div>
 
-    <article class="media-card">
-      <div class="game-art">🗺️</div>
-      <div class="card-body">
-        <span class="tag">ADVENTURE</span>
-        <h3>Adventure Games</h3>
-        <p>Discover new worlds.</p>
-      </div>
-    </article>
-  </div>
+        <div class="card">
+            <div class="card-icon">🗺️</div>
+            <h3>Adventure Games</h3>
+            <p>Explore exciting virtual worlds.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">♟️</div>
+            <h3>Strategy Games</h3>
+            <p>Plan, think and make smart decisions.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🕹️</div>
+            <h3>Arcade Games</h3>
+            <p>Enjoy classic and modern arcade games.</p>
+        </div>
+    </div>
 </main>
 
 <footer>
-  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+    <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
 </footer>
 
 </body>
