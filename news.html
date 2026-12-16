@@ -2,69 +2,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>News | SILVER-GIGGLE</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILVER-GIGGLE | News</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-<header class="navbar">
-  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
-  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navLinks">
-    <a href="index.html">Home</a>
-    <a href="movies.html">Movies</a>
-    <a href="music.html">Music</a>
-    <a href="gaming.html">Gaming</a>
-    <a class="active" href="news.html">News</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">SILVER-GIGGLE</h2>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main class="page">
-  <div class="page-heading">
-    <span class="eyebrow">WHAT'S HAPPENING</span>
-    <h1>Entertainment <span>News</span></h1>
-    <p>Read stories about entertainment, creativity and technology.</p>
-  </div>
+<main class="container page-content">
+    <h1 class="page-title">Entertainment Stories 📰</h1>
+    <p class="page-intro">Read our sample entertainment articles.</p>
 
-  <div class="content-grid">
-    <article class="media-card">
-      <div class="news-art">🎬</div>
-      <div class="card-body">
-        <span class="tag">MOVIES</span>
-        <h3>The Future of Cinema</h3>
-        <p>Discover how technology is changing filmmaking.</p>
-      </div>
-    </article>
+    <div class="card-grid">
+        <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>The Future of Cinema</h3>
+            <p>Discover how technology is changing movie experiences.</p>
+            <span class="category">Movies</span>
+        </article>
 
-    <article class="media-card">
-      <div class="news-art">🎤</div>
-      <div class="card-body">
-        <span class="tag">MUSIC</span>
-        <h3>Music Around the World</h3>
-        <p>Explore the influence of global music.</p>
-      </div>
-    </article>
+        <article class="card">
+            <div class="card-icon">🎵</div>
+            <h3>African Music on the World Stage</h3>
+            <p>Explore the growing influence of African music.</p>
+            <span class="category">Music</span>
+        </article>
 
-    <article class="media-card">
-      <div class="news-art">🎮</div>
-      <div class="card-body">
-        <span class="tag">GAMING</span>
-        <h3>Gaming and Innovation</h3>
-        <p>Discover new ideas in gaming.</p>
-      </div>
-    </article>
-  </div>
+        <article class="card">
+            <div class="card-icon">🎮</div>
+            <h3>The Growth of Gaming</h3>
+            <p>Learn about the evolution of the gaming industry.</p>
+            <span class="category">Gaming</span>
+        </article>
 
-  <p class="notice">The articles shown are sample stories, not live news reports.</p>
+        <article class="card">
+            <div class="card-icon">🌟</div>
+            <h3>Entertainment and Creativity</h3>
+            <p>Discover how creativity inspires entertainment.</p>
+            <span class="category">Culture</span>
+        </article>
+    </div>
+
+    <p class="small-text">These are sample articles, not live news updates.</p>
 </main>
 
 <footer>
-  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+    <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
 </footer>
 
 </body>
