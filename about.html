@@ -2,61 +2,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | SILVER-GIGGLE</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILVER-GIGGLE | About</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-<header class="navbar">
-  <a href="index.html" class="logo">SILVER<span>-GIGGLE</span></a>
-  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-  <nav id="navLinks">
-    <a href="index.html">Home</a>
-    <a href="movies.html">Movies</a>
-    <a href="music.html">Music</a>
-    <a href="gaming.html">Gaming</a>
-    <a href="news.html">News</a>
-    <a class="active" href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">SILVER-GIGGLE</h2>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main class="page">
-  <div class="page-heading">
-    <span class="eyebrow">OUR STORY</span>
-    <h1>About <span>SILVER-GIGGLE</span></h1>
-    <p>Discover the platform and the ideas behind it.</p>
-  </div>
+<main class="container page-content">
+    <h1 class="page-title">About SILVER-GIGGLE</h1>
 
-  <section class="about-box">
-    <div class="about-icon">✨</div>
-    <h2>Who We Are</h2>
-    <p>SILVER-GIGGLE is an entertainment platform created to bring movies, music, gaming and entertainment stories together in one exciting digital space.</p>
-  </section>
+    <section class="content-panel">
+        <h2>Who We Are</h2>
+        <p>
+            SILVER-GIGGLE is an entertainment website designed to bring
+            movies, music, gaming and entertainment stories together
+            in one convenient place.
+        </p>
+    </section>
 
-  <div class="content-grid">
-    <article class="info-card">
-      <h2>🎯 Our Mission</h2>
-      <p>To make discovering entertainment simple, enjoyable and accessible.</p>
-    </article>
+    <section class="content-panel">
+        <h2>Our Mission</h2>
+        <p>
+            To provide an enjoyable online entertainment experience
+            where visitors can explore different forms of entertainment.
+        </p>
+    </section>
 
-    <article class="info-card">
-      <h2>🌟 Our Vision</h2>
-      <p>To become a creative destination for entertainment lovers.</p>
-    </article>
+    <section class="content-panel">
+        <h2>Our Vision</h2>
+        <p>
+            To become a creative and welcoming destination for
+            entertainment lovers.
+        </p>
+    </section>
 
-    <article class="info-card">
-      <h2>💡 Our Values</h2>
-      <p>Creativity, innovation, discovery and positive experiences.</p>
-    </article>
-  </div>
+    <section class="content-panel">
+        <h2>Our Values</h2>
+        <ul class="value-list">
+            <li>Creativity</li>
+            <li>Innovation</li>
+            <li>Entertainment</li>
+            <li>Community</li>
+        </ul>
+    </section>
 </main>
 
 <footer>
-  <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
+    <p>© <span class="year"></span> SILVER-GIGGLE. All rights reserved.</p>
 </footer>
 
 </body>
