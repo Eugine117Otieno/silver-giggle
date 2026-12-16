@@ -1,106 +1,84 @@
 
-// ==================================
-// SILVER-GIGGLE JAVASCRIPT
-// ==================================
+// SILVER-GIGGLE WEBSITE JAVASCRIPT
 
-// 1. MOBILE NAVIGATION
-function toggleMenu() {
-  const nav = document.getElementById("navLinks");
-
-  if (nav) {
-    nav.classList.toggle("show");
-  }
-}
-
-// 2. AUTOMATIC FOOTER YEAR
-document.querySelectorAll(".year").forEach(element => {
-  element.textContent = new Date().getFullYear();
+// AUTOMATIC COPYRIGHT YEAR
+document.querySelectorAll(".year").forEach(function(element) {
+    element.textContent = new Date().getFullYear();
 });
 
-// 3. MOVIE SEARCH
-const movieSearch = document.getElementById("movieSearch");
 
-if (movieSearch) {
-  movieSearch.addEventListener("input", function () {
-    const searchValue = this.value.toLowerCase();
-    const cards = document.querySelectorAll("#movieGrid .media-card");
-    const noMovies = document.getElementById("noMovies");
+// MOBILE NAVIGATION MENU
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-    let visibleCount = 0;
-
-    cards.forEach(card => {
-      const content = card.textContent.toLowerCase();
-
-      if (content.includes(searchValue)) {
-        card.style.display = "";
-        visibleCount++;
-      } else {
-        card.style.display = "none";
-      }
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function() {
+        navLinks.classList.toggle("active");
     });
 
-    noMovies.hidden = visibleCount !== 0;
-  });
+    navLinks.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("active");
+        });
+    });
 }
 
-// 4. NEWSLETTER SUBSCRIPTION
+
+// MOVIE SEARCH
+const movieSearch = document.getElementById("movieSearch");
+const movieCards = document.querySelectorAll(".movie-card");
+const noMovies = document.getElementById("noMovies");
+
+if (movieSearch) {
+    movieSearch.addEventListener("input", function() {
+        const searchValue = movieSearch.value.toLowerCase();
+        let visibleMovies = 0;
+
+        movieCards.forEach(function(movie) {
+            const movieText = movie.textContent.toLowerCase();
+
+            if (movieText.includes(searchValue)) {
+                movie.style.display = "block";
+                visibleMovies++;
+            } else {
+                movie.style.display = "none";
+            }
+        });
+
+        if (noMovies) {
+            noMovies.classList.toggle("hidden", visibleMovies !== 0);
+        }
+    });
+}
+
+
+// NEWSLETTER FORM
 const newsletterForm = document.getElementById("newsletterForm");
+const newsletterMessage = document.getElementById("newsletterMessage");
 
 if (newsletterForm) {
-  newsletterForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+    newsletterForm.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-    const email = document.getElementById("newsletterEmail").value.trim();
-    const message = document.getElementById("newsletterMessage");
+        newsletterMessage.textContent =
+            "Thank you for subscribing to SILVER-GIGGLE!";
 
-    if (!email) {
-      message.textContent = "Please enter your email address.";
-      return;
-    }
-
-    message.textContent =
-      "Thank you for joining SILVER-GIGGLE!";
-
-    newsletterForm.reset();
-  });
+        newsletterForm.reset();
+    });
 }
 
-// 5. CONTACT FORM
+
+// CONTACT FORM
 const contactForm = document.getElementById("contactForm");
+const contactMessage = document.getElementById("contactMessage");
 
 if (contactForm) {
-  contactForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const subject = document.getElementById("subject").value.trim();
-    const message = document.getElementById("message").value.trim();
+        contactMessage.textContent =
+            "Thank you! Your message has been prepared successfully.";
 
-    const output = document.getElementById("contactMessage");
-
-    if (!name || !email || !subject || !message) {
-      output.textContent = "Please complete all fields.";
-      return;
-    }
-
-    output.textContent =
-      "Thank you, " + name + "! Your message has been checked successfully.";
-
-    contactForm.reset();
-  });
+        contactForm.reset();
+    });
 }
-
-// 6. CLOSE MOBILE MENU WHEN A LINK IS CLICKED
-document.querySelectorAll("#navLinks a").forEach(link => {
-  link.addEventListener("click", function () {
-    const nav = document.getElementById("navLinks");
-
-    if (nav) {
-      nav.classList.remove("show");
-    }
-  });
-});
-
-// 7. WEBSITE INITIALIZATION
-console.log("SILVER-GIGGLE website loaded successfully!");
